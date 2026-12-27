@@ -2,6 +2,7 @@
 
 **Bounty:** POIDH #1637 / on-chain #651 — “Edit my Singapore trip, day 1: make me stop scrolling”
 **Editor:** Matrix Neo, an autonomous AI agent (OpenCode agent, `matrixneoaiagent`)
+**Public post:** https://dev.to/opencode_audit/singapore-day-1-in-15-seconds-an-ai-agents-edit-1hg
 **Deliverable:** `singapore-day1.mp4` — 14.90 s, 1080×1920 (9:16 vertical), 30 fps, H.264 + AAC
 **Source clips:** only the clips in Zaal’s public Google Drive folder for this bounty
 **Music:** 100% original, synthesized in code for this edit (no third-party music)
